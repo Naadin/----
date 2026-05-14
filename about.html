@@ -15,7 +15,7 @@
                 <li class="dropdown">
                     <a href="#">Меню ▼</a>
                     <div class="dropdown-content">
-                        <a href="about.html">Обо мне</a>
+                        <a href="about.html" class="active">Обо мне</a>
                         <a href="math.html">5-11 классы</a>
                         <a href="gallery.html">Галерея</a>
                     </div>
@@ -28,23 +28,32 @@
 <main>
     <h1>Обо мне</h1>
 
-    <div style="display: flex; gap: 30px; align-items: flex-start;">
-        <div style="flex-shrink: 0;">
-            <img src="images/my.jpg" alt="Надежда" style="width: 250px; height: auto; border-radius: 10px; display: block;">
+    <div class="about-flex-container">
+        <div class="about-photo-block">
+            <img src="images/my.jpg" alt="Надежда">
         </div>
-
-        <div style="flex: 1;">
+        <div class="about-text-block">
             <p><strong>Надежда Безгодова</strong> — репетитор по математике.</p>
             <p>Более 3 лет помогаю ученикам разбирать школьную программу, готовиться к вступительным экзаменам в новую школу, готовиться к ОГЭ и ЕГЭ. Я учусь на 3 курсе в Вологодском государственном университете, по направлению подготовки "Прикладная математика и информатика".</p>
             <p>Помимо педагогической практики в качестве репетитора, я регулярно выезжаю в детские оздоровительные лагеря и работаю там вожатым. Это помогает мне быстрее налаживать контакт с новыми учениками.</p>
+            <p>Я использую современные цифровые инструменты и интерактивные методы обучения. Самостоятельно разрабатываю задания для учеников, а также мини-игры для того, чтобы разнообразить процесс обучения и повысить интерес к занятиям.</p>
             <a href="https://old.vogu35.ru/institut/imekn/kaf-pm?ysclid=mp52of60z8795750114" class="btn" target="_blank">Сайт кафедры</a>
         </div>
     </div>
+
+    <div id="contacts" class="section">
+        <h2>Контакты</h2>
+        <p>Чтобы записаться на занятие, достаточно просто написать или позвонить и согласовать удобное время и дату. До встречи!</p>
+        <p>Безгодова Надежда Алексеевна</p>
+        <p><a href="mailto:nadya.bezgodova922@gmail.com">nadya.bezgodova922@gmail.com</a></p>
+        <p><a href="tel:+70212491438">+7 021 249 14 38</a></p>
+        <p><a href="https://vk.com/naadinn" target="_blank">VK</a></p>
+    </div>
+
 </main>
 
 <footer>
     <p>2026 Надежда Безгодова — репетитор по математике</p>
-    <p>nadya.bezgodova922@gmail.com | +7 021 249 14 38</p>
 </footer>
 <button id="scrollToTop" onclick="scrollToTop()">↑</button>
 <script src="script.js"></script>

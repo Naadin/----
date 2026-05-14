@@ -109,19 +109,6 @@ h1 {
     border-left: none;
 }
 
-.btn {
-    display: inline-block;
-    background-color: #FAF4CD;
-    color: #93ABD8;
-    padding: 0.7rem 1.5rem;
-    border-radius: 30px;         
-    text-decoration: none;
-    font-weight: bold;
-    border: none;
-    cursor: pointer;
-    margin-top: 1rem;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;          
@@ -215,4 +202,88 @@ footer {
     margin: 1rem 0;
     background-color: rgba(250, 244, 205, 0.08);
     border-radius: 12px;
+}
+
+.about-flex-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.about-photo-block {
+    flex-shrink: 0;
+}
+        
+.about-photo-block img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.about-text-block {
+    flex: 1;
+    min-width: 200px;
+}
+
+@media (max-width: 768px) {
+    .about-flex-container {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center;
+    }
+            
+    .about-photo-block {
+        margin-bottom: 20px;
+    }
+            
+    .about-photo-block img {
+        margin: 0 auto;
+    }
+            
+    .about-text-block {
+        text-align: left;
+    }
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FAF4CD;
+    color: #93ABD8;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    font-size: 1.2rem;
+}
+
+.btn:hover {
+    background-color: #e6dfb5;
+    color: #6b8bb8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn:focus {
+    outline: none;
+    background-color: #e6dfb5;
+    color: #6b8bb8;
+    transform: translateY(-2px);
+    box-shadow: 0 0 0 3px rgba(250, 244, 205, 0.6);
+}
+
+.btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid #FAF4CD;
+    padding-bottom: 0.5rem;
 }
