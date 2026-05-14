@@ -1,0 +1,218 @@
+* {                             
+    margin: 0;                  
+    padding: 0;                 
+    box-sizing: border-box;
+}
+
+body {                          
+    font-family: 'Segoe UI', Verdana, Geneva, Tahoma, sans-serif;    
+    background-color: #93ABD8;
+    color: #FAF4CD;
+    line-height: 1.5;
+    display: flex;              
+    flex-direction: column;     
+    min-height: 100vh;
+    font-size: 1.7rem;
+}
+
+header {
+    background-color: #7a96b8;
+    padding: 1rem 2rem;         
+    border-bottom: 2px solid #FAF4CD;       
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;             
+    display: flex;              
+    justify-content: space-between;
+    align-items: center;        
+    flex-wrap: wrap;            
+}
+
+.logo a {
+    color: #FAF4CD;
+    text-decoration: none;      
+    font-size: 1.5rem;          
+    font-weight: bold;
+}
+
+ul {
+    padding-right: 0.5rem;
+}
+
+nav ul {                        
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    color: #FAF4CD;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.dropdown {                 
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;          
+    position: absolute;     
+    background-color: #7a96b8;
+    min-width: 160px;
+    top: 100%;              
+    left: 0;
+    border-radius: 8px;
+    padding: 0.5rem 0;
+    border: 1px solid #FAF4CD;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #FAF4CD;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #5f7b9e;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+    flex: 1;
+}
+
+h1, h2, h3 {
+    color: #FAF4CD;
+    margin-bottom: 2.5rem;
+    margin-top: 2.5rem;
+}
+
+h1 {
+    font-size: 4rem;
+    padding-left: 0;
+    text-align: left;
+    border-left: none;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FAF4CD;
+    color: #93ABD8;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;         
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;          
+    margin: 1.5rem 0;
+    background-color: rgba(250, 244, 205, 0.1);
+    border-radius: 16px;
+    overflow: hidden;                   
+}
+
+th, td {
+    border: 1px solid #FAF4CD;
+    padding: 0.8rem;
+    text-align: left;
+    color: #FAF4CD;
+}
+
+th {
+    background-color: rgba(250, 244, 205, 0.2);
+}
+
+footer {
+    background-color: #5f7b9e;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-top: 1px solid #FAF4CD;
+    color: #FAF4CD;
+}
+
+#scrollToTop {                  
+    position: fixed;            
+    bottom: 30px;              
+    right: 30px;                
+    background-color: #FAF4CD;
+    color: #93ABD8;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;              
+    font-weight: bold;
+}
+
+.section {
+    margin-bottom: 2rem;
+}
+
+.two-columns {                  
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.column {
+    flex: 1;                
+    min-width: 250px;       
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.gallery-card {
+    background-color: rgba(250, 244, 205, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #FAF4CD;
+    text-align: center;
+}
+
+.gallery-card img {
+    width: 100%;            
+    height: auto;
+    display: block;
+}
+
+.gallery-card p {           
+    padding: 0.8rem;
+    color: #FAF4CD;
+}
+
+.testimonial {
+    border-left: 4px solid #FAF4CD;
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: rgba(250, 244, 205, 0.08);
+    border-radius: 12px;
+}
